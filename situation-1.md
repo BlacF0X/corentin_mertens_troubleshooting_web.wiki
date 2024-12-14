@@ -10,9 +10,9 @@ la première chose a faire est de tester les links vers les 2 sites www et blogs
 
 ![#4](https://github.com/user-attachments/assets/1c0afff9-4149-4903-8551-1f6907555a59)
 
-On peut voir ici que "links http://www.woodytoys.lab" renvoie bien la page www 
+On peut voir ici que links http://www.woodytoys.lab renvoie bien la page www 
 
-mais le "links http://blog.woodytoys.lab" renvoie aussi la page www
+mais le links http://blog.woodytoys.lab renvoie aussi la page www
 
 # recherche de l'origine du problème
 tout d'abord nous allons lancer une capture wireshark entre le switch et le www et refaire un links vers blog
@@ -46,7 +46,7 @@ en allant voir dans ce fichier on peut effectivement voir que le port d'écoute 
 # explication du problème
 
 lors d'un links, si on ne précise pas le port d'écoute avec :xxxx par défaut le port utilisé sera 80.
-Dans ce cas ci, vu que le port de blog est 80, lorsque l'on va appeler blog via le links on va l'appeler avec le port 80 et il va donc renvoyer la page qui ecoute sur le port 80 ==> www
+Dans ce cas ci, vu que le port de blog est 80, lorsque l'on va appeler blog via le links on va l'appeler avec le port 80 et il va donc renvoyer la page www
 
 # correction du problème
 
