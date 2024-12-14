@@ -35,9 +35,15 @@ on peut confirmer ca en allant voir le fichier ports.conf
 
 ![#8](https://github.com/user-attachments/assets/12ddd8ad-e868-4a53-9aa0-56bfa168ba30)
 
+affichons la configuration d'apache2
+
+![#14](https://github.com/user-attachments/assets/86869db0-595d-4b86-ad97-d807c6de1db8)
+
+on peut voir ici qu'en effet la page blog n'écoute pas sur le port 80 mais sur le port 8000
+
 # origine du problème
 
-le problème vient probablement du fichier blog-woodytoys-lab.conf
+le problème vient donc du fichier blog-woodytoys-lab.conf
 
 en allant voir dans ce fichier on peut effectivement voir que le port d'écoute est 8000
 
